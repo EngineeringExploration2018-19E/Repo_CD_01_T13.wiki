@@ -40,6 +40,8 @@
 
 ## DESIGN IDEA 4
 
+![](![screenshot_20180927_103742](https://user-images.githubusercontent.com/42540178/46215132-39dc1e00-c35a-11e8-86f2-6dc92e85c4d9.jpg))
+
 1.	Digital Printing Machine
 
 2.	Machine works on electricity supply
