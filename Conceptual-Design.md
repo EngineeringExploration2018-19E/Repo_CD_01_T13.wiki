@@ -18,6 +18,8 @@
 
 ## DESIGN IDEA 2
 
+![](![screenshot_20180905-221702](https://user-images.githubusercontent.com/42540178/46214838-9559dc00-c359-11e8-861e-3729ec78965b.jpg))
+
 1.	Designing machine
 
 2.	It is manually operated
