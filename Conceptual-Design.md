@@ -29,6 +29,8 @@
 
 ## DESIGN IDEA 3
 
+![](![screenshot_20180906_080930](https://user-images.githubusercontent.com/42540178/46214897-b4f10480-c359-11e8-93a4-f69e68b21d4e.jpg))
+
 1.	Egg CNC machine
 
 2.	It works on Electricity supply
