@@ -6,7 +6,6 @@
 
 ## DESIGN IDEA 1
 
-![screenshot_20180905_222112](https://user-images.githubusercontent.com/42540178/46241427-6f731c80-c3d7-11e8-8a94-762d14581540.jpg)
 
 
 1.	Handwriting machine
@@ -19,7 +18,7 @@
 
 ## DESIGN IDEA 2
 
-![](![screenshot_20180905-221702](https://user-images.githubusercontent.com/42540178/46214838-9559dc00-c359-11e8-861e-3729ec78965b.jpg))
+
 
 1.	Designing machine
 
@@ -30,7 +29,7 @@
 
 ## DESIGN IDEA 3
 
-![](![screenshot_20180906_080930](https://user-images.githubusercontent.com/42540178/46214897-b4f10480-c359-11e8-93a4-f69e68b21d4e.jpg))
+
 
 1.	Egg CNC machine
 
@@ -40,8 +39,6 @@
 
 
 ## DESIGN IDEA 4
-
-![](![screenshot_20180927_103742](https://user-images.githubusercontent.com/42540178/46215132-39dc1e00-c35a-11e8-86f2-6dc92e85c4d9.jpg))
 
 1.	Digital Printing Machine
 
