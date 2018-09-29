@@ -32,6 +32,10 @@
 
 ## DESIGN IDEA 3
 
+![screenshot_20180906_080930](https://user-images.githubusercontent.com/42540178/46241599-ef01eb00-c3d9-11e8-8f04-2ba77d6e86ff.jpg)
+
+
+
 
 
 1.	Egg CNC machine
