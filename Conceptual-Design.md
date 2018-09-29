@@ -19,6 +19,8 @@
 
 ## DESIGN IDEA 2
 
+![screenshot_20180905-221702](https://user-images.githubusercontent.com/42540178/46241590-c679f100-c3d9-11e8-806d-3b37dd1c686d.jpg)
+
 
 
 1.	Designing machine
