@@ -8,3 +8,5 @@
 
 ### So when the integration of Sprint1 is done, we were expecting the above mentioned function to be achieved.
 
+![image](https://user-images.githubusercontent.com/42540178/49449037-0b6a3b80-f800-11e8-9e9f-f2a6d0214fca.png)
+
