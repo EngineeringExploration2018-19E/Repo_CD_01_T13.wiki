@@ -1,4 +1,4 @@
-## Absrtact
+## Abstract
 
 A machine which makes designs on the objects is called a designing machine. There are different machines which can be used to make designs:
 
