@@ -1,3 +1,5 @@
+# Building and Testing
+
 ![image](https://user-images.githubusercontent.com/42540178/49446635-a6f8ad80-f7fa-11e8-931e-9604d01c5782.png)
 
 
@@ -10,3 +12,6 @@
 
 ![image](https://user-images.githubusercontent.com/42540178/49449037-0b6a3b80-f800-11e8-9e9f-f2a6d0214fca.png)
 
+### As mentioned above the pen holder holds the pen and moves smoothly as powered by stepper motor. The pen holder will be attached to the bolts on the rod, which is in turn inserted within the holes made on the supporter plates. A servo motor is fixed to one side of the pen holder. The stepper which powers the pen holder to move is also fixed to the supporter plates itself. So now as part of building the model setup is ready to test.
+
+### As power is supplied by 12V battery the stepper motors and servo motor moves accord with aurdino program.
